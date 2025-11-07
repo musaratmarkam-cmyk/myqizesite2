@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MCQ Quiz</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  .quiz-box {
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    padding: 20px 40px;
+    max-width: 400px;
+    width: 100%;
+  }
+  h2 {
+    text-align: center;
+    color: #333;
+  }
+  .option {
+    background: #f1f1f1;
+    border-radius: 8px;
+    margin: 10px 0;
+    padding: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  .option:hover {
+    background: #d9eaff;
+  }
+  .correct {
+    background: #d4edda;
+    border: 2px solid #28a745;
+  }
+  .wrong {
+    background: #f8d7da;
+    border: 2px solid #dc3545;
+  }
+  .symbol {
+    float: right;
+    font-size: 20px;
+  }
+</style>
+</head>
+<body>
+
+<div class="quiz-box">
+  <h2>Which is the capital of India?</h2>
+  <div class="option" onclick="checkAnswer(this, true)">New Delhi <span class="symbol"></span></div>
+  <div class="option" onclick="checkAnswer(this, false)">Mumbai <span class="symbol"></span></div>
+  <div class="option" onclick="checkAnswer(this, false)">Kolkata <span class="symbol"></span></div>
+  <div class="option" onclick="checkAnswer(this, false)">Chennai <span class="symbol"></span></div>
+</div>
+
+<script>
+function checkAnswer(element, isCorrect) {
+  let options = document.querySelectorAll('.option');
+  options.forEach(opt => {
+    opt.style.pointerEvents = 'none'; // disable clicking again
+  });
+
+  if (isCorrect) {
+    element.classList.add('correct');
+    element.querySelector('.symbol').textContent = "✅";
+  } else {
+    element.classList.add('wrong');
+    element.querySelector('.symbol').textContent = "❌";
+    // Show correct one
+    options.forEach(opt => {
+      if (opt.textContent.includes("New Delhi")) {
+        opt.classList.add('correct');
+        opt.querySelector('.symbol').textContent = "✅";
+      }
+    });
+  }
+}
+</script>
+
+</style>
+</head>
+<body>
+
+<div class="quiz-box">
+  <h3>Which is the capital of India?</h3>
+  <div class="option" onclick="checkAnswer(this, true)">New Delhi <span class="symbol"></span></div>
+  <div class="option" onclick="checkAnswer(this, false)">Mumbai <span class="symbol"></span></div>
+  <div class="option" onclick="checkAnswer(this, false)">Kolkata <span class="symbol"></span></div>
+  <div class="option" onclick="checkAnswer(this, false)">Chennai <span class="symbol"></span></div>
+</div>
+
+<script>
+function checkAnswer(element, isCorrect) {
+  let options = document.querySelectorAll('.option');
+  options.forEach(opt => {
+    opt.style.pointerEvents = 'none'; // disable clicking again
+  });
+
+  if (isCorrect) {
+    element.classList.add('correct');
+    element.querySelector('.symbol').textContent = "✅";
+  } else {
+    element.classList.add('wrong');
+    element.querySelector('.symbol').textContent = "❌";
+    // Show correct one
+    options.forEach(opt => {
+      if (opt.textContent.includes("mumbai")) {
+        opt.classList.add('correct');
+        opt.querySelector('.symbol').textContent = "✅";
+      }
+    });
+  }
+}
+</script>
+
+</style>
+</head>
+<body>
+
+<div class="quiz-box">
+  <h2>Which is the capital of India?</h2>
+  <div class="option" onclick="checkAnswer(this, true)">New Delhi <span class="symbol"></span></div>
+  <div class="option" onclick="checkAnswer(this, false)">Mumbai <span class="symbol"></span></div>
+  <div class="option" onclick="checkAnswer(this, false)">Kolkata <span class="symbol"></span></div>
+  <div class="option" onclick="checkAnswer(this, false)">Chennai <span class="symbol"></span></div>
+</div>
+
+<script>
+function checkAnswer(element, isCorrect) {
+  let options = document.querySelectorAll('.option');
+  options.forEach(opt => {
+    opt.style.pointerEvents = 'none'; // disable clicking again
+  });
+
+  if (isCorrect) {
+    element.classList.add('correct');
+    element.querySelector('.symbol').textContent = "✅";
+  } else {
+    element.classList.add('wrong');
+    element.querySelector('.symbol').textContent = "❌";
+    // Show correct one
+    options.forEach(opt => {
+      if (opt.textContent.includes("chennai")) {
+        opt.classList.add('correct');
+        opt.querySelector('.symbol').textContent = "✅";
+      }
+    });
+  }
+}
+</script>
+
+</style>
+</head>
+<body>
+
+<div class="quiz-box">
+  <h2>Which is the capital of India?</h2>
+  <div class="option" onclick="checkAnswer(this, true)">New Delhi <span class="symbol"></span></div>
+  <div class="option" onclick="checkAnswer(this, false)">Mumbai <span class="symbol"></span></div>
+  <div class="option" onclick="checkAnswer(this, false)">Kolkata <span class="symbol"></span></div>
+  <div class="option" onclick="checkAnswer(this, false)">Chennai <span class="symbol"></span></div>
+</div>
+
+<script>
+function checkAnswer(element, isCorrect) {
+  let options = document.querySelectorAll('.option');
+  options.forEach(opt => {
+    opt.style.pointerEvents = 'none'; // disable clicking again
+  });
+
+  if (isCorrect) {
+    element.classList.add('correct');
+    element.querySelector('.symbol').textContent = "✅";
+  } else {
+    element.classList.add('wrong');
+    element.querySelector('.symbol').textContent = "❌";
+    // Show correct one
+    options.forEach(opt => {
+      if (opt.textContent.includes("New Delhi")) {
+        opt.classList.add('correct');
+        opt.querySelector('.symbol').textContent = "✅";
+      }
+    });
+  }
+}
+</script>
+
+</body>
+</html>
